@@ -1,0 +1,35 @@
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+
+# Uploaded media files (keep folder structure if needed)
+media/*
+!media/.gitkeep
+
+# Environment variables
+.env
+.env.*
+!.env.example
